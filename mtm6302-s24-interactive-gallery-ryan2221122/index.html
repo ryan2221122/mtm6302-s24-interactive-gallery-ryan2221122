@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An interactive image gallery showcasing landscape photography.">
+    <title>Interactive Landscape Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Interactive Gallery</h1>
+    </header>
+
+    <main>
+        <div id="gallery-container" class="gallery-grid"></div>
+    </main>
+
+    <div id="lightbox" class="lightbox-overlay">
+        <div class="lightbox-content">
+            <button id="close-btn" aria-label="Close lightbox">✕</button>
+            <img id="hd-image" src="" alt="Full size image">
+            <p id="caption-text"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
